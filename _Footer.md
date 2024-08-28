@@ -17,4 +17,5 @@ I created inbound rules that allowed certain traffic
 5. Starting to play around with cloudwatch and creating an alarm me based on specific log data, such as an unusual number of rejected connections or traffic from a specific IP range:
 ![image](https://github.com/user-attachments/assets/b76696ff-3465-4953-9f15-4afc97e598c9)
 ![image](https://github.com/user-attachments/assets/e6357d93-6a2e-41e6-8b6b-42e5e1b70daa)
+![image](https://github.com/user-attachments/assets/0e804b9c-0c89-4622-bb74-cbf74101272a)
 
