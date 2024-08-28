@@ -26,3 +26,7 @@ This project addresses critical security issues within a cloud environment, incl
 5. Incident Response:
 - Automated Response: Implementing automated responses for certain security events, such as automatically revoking access or isolating affected resources if a breach is detected.
 - Incident Management Plan: Developing a comprehensive incident response plan to address potential security breaches, including steps for containment, eradication, recovery, and post-incident analysis.
+
+CONCLUSION/REFLECTION:
+
+To conclude this milestone, I realized how much I’ve learned about cloud security and AWS services. My goal was to create a secure cloud environment, and I think I made some solid progress in that direction. Setting up Network ACLs (NACLs) to protect my subnets was a great starting point, and it really helped me understand how crucial it is to control traffic at multiple layers within a VPC. The WAF portion was challenging, and it didn’t go as smoothly as I hoped due to some issues with associating the Web ACL with my resources, which was frustrating. But I decided to set it aside and move forward with other aspects of the project, which I think was the right call. I enjoyed branching out in AWS, working with VPC Flow Logs and CloudWatch. Setting up Flow Logs to capture and analyze IP traffic gave me a lot of insight into what’s happening in my VPC. Creating CloudWatch alarms was another interesting aspect of my project and how they could alert me to potential security issues.
