@@ -21,7 +21,7 @@ This project addresses critical security issues within a cloud environment, incl
 
 4. Monitoring and Logging:
 - AWS CloudTrail and CloudWatch: Setting up AWS CloudTrail to log all API activity and AWS CloudWatch for real-time monitoring of system metrics and logs. Alerts are configured to notify administrators of any unusual or unauthorized activity.
-- AWS Config: Utilizing AWS Config to continuously monitor and record the configuration of your AWS resources, helping you to assess compliance with internal policies and regulatory requirements.
+- AWS Config: Utilizing AWS Config to continuously monitor and record the configuration of my AWS resources, helping assess compliance with internal policies and regulatory requirements.
 
 5. Incident Response:
 - Automated Response: Implementing automated responses for certain security events, such as automatically revoking access or isolating affected resources if a breach is detected.
